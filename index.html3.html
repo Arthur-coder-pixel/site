@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>РОСТ — сайты для малого бизнеса от 5 000 ₸</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06201f;--bg2:#0b2e2c;--ink:#eef7f5;--mute:#9db8b4;--sun:#ffd23f;--on-sun:#06201f;--line:#1d4744;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f1f6f5;--bg2:#ffffff;--ink:#0b1f1e;--mute:#4d6a66;--line:#cfdcda;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f1f6f5;--bg2:#ffffff;--ink:#0b1f1e;--mute:#4d6a66;--line:#cfdcda;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,Arial,sans-serif;padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+main{max-width:640px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Unbounded,Arial,sans-serif;line-height:1.12;margin:0}
+h1{font-size:clamp(32px,9.5vw,50px);font-weight:800}
+h2{font-size:25px;font-weight:800;margin:64px 0 12px}
+h3{font-size:18px;font-weight:500}
+p{margin:0}
+.mute{color:var(--mute)}
+.logo{font-family:Unbounded,Arial,sans-serif;font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px;padding:20px 0}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--sun);display:grid;place-items:center;color:var(--on-sun);font-style:normal;font-size:16px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--mute);margin:18px 0 20px}
+.lead{font-size:18px;color:var(--mute);margin:18px 0 26px;max-width:36ch}
+.btn{display:inline-block;background:var(--sun);color:var(--on-sun);font-weight:800;text-decoration:none;padding:15px 24px;border-radius:14px;font-size:17px;border:0;font-family:inherit;cursor:pointer;text-align:center}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:18px;margin-top:44px;overflow:hidden}
+.stats div{padding:20px 18px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.stats div:nth-child(2n){border-right:0}
+.stats div:nth-last-child(-n+2){border-bottom:0}
+.stats b{display:block;font-family:Unbounded,Arial,sans-serif;font-size:22px}
+.stats span{color:var(--mute);font-size:14px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:14px}
+.card .price{font-family:Unbounded,Arial,sans-serif;font-weight:800;font-size:26px;color:var(--sun);margin:8px 0}
+.card.hot{border-color:var(--sun)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--mute)}
+.steps{list-style:none;margin:20px 0 0;padding:0;border-left:2px solid var(--line)}
+.steps li{padding:0 0 26px 22px;position:relative}
+.steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--sun)}
+.steps b{display:block;font-size:18px}
+.demo{display:grid;gap:14px;margin-top:18px}
+.phone{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:14px}
+.screen{border-radius:14px;overflow:hidden;background:#f4f2ee;color:#14213d;padding:0 0 16px}
+.pole{height:12px;background:repeating-linear-gradient(135deg,#c8352b 0 12px,#fff 12px 24px,#1f3a93 24px 36px,#fff 36px 48px)}
+.screen h4{font-family:Unbounded,Arial,sans-serif;font-size:26px;margin:14px 16px 4px}
+.screen p{margin:0 16px;font-size:14px}
+.screen .fake{margin:12px 16px 0;display:inline-block;background:#c8352b;color:#fff;font-weight:700;font-size:13px;padding:8px 14px;border-radius:99px}
+.screen.cafe{background:#1b1410;color:#f3e6d6}
+.screen.cafe .fake{background:#e0a458;color:#1b1410}
+.cup{height:12px;background:repeating-linear-gradient(90deg,#e0a458 0 20px,#6b4226 20px 40px)}
+.phone small{display:block;margin-top:10px;color:var(--mute);font-size:14px}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:14px;margin-top:18px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{font:inherit;padding:13px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+footer{text-align:center;color:var(--mute);font-size:14px;margin:48px 0 8px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;justify-content:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,var(--bg) 40%);z-index:5}
+.bar .btn{flex:1;max-width:460px}
+.bar .wa{flex:none;width:54px;padding:0;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--line);color:var(--ink)}
+#load{position:fixed;inset:0;background:var(--bg);z-index:20;display:grid;place-items:center;animation:gone .5s 3.2s forwards}
+#load .in{text-align:center}
+#load .num{font-family:Unbounded,Arial,sans-serif;font-weight:800;font-size:64px;color:var(--sun)}
+#load .bar2{width:200px;height:3px;background:var(--line);margin:16px auto 0;border-radius:3px;overflow:hidden}
+#load .bar2 i{display:block;height:100%;width:0;background:var(--sun);animation:fill 1.8s ease-out forwards}
+#load.hide{opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+@keyframes fill{to{width:100%}}
+@keyframes gone{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){#load{animation-duration:.01s;animation-delay:.3s}#load .bar2 i{animation:none;width:100%}html{scroll-behavior:auto}}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0}.top .logo{padding:0}
+.ib{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:20px;cursor:pointer;margin-left:8px}
+#nav{display:none;flex-direction:column;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:8px;margin-bottom:8px}#nav.open{display:flex}
+#nav a{color:var(--ink);text-decoration:none;padding:12px 14px;border-radius:10px;font-weight:600}
+.btn.mini{margin-top:14px;padding:11px 18px;font-size:15px}
+.ck{display:flex;gap:12px;align-items:center;font-weight:600}.ck input{width:22px;height:22px;flex:none;accent-color:#ffd23f}.ck span{flex:1}.ck b{white-space:nowrap}
+.total{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;font-weight:600}.total b{font-family:Unbounded,Arial,sans-serif;font-size:24px;color:var(--sun)}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:10px}summary{font-weight:700;cursor:pointer}details p{margin-top:10px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--sun);color:var(--on-sun);font-weight:700;padding:10px 16px;border-radius:12px;z-index:30;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s;max-width:90%;text-align:center}#toast.on{opacity:1;visibility:visible}
+</style>
+</head>
+<body>
+<div id="load" aria-hidden="true"><div class="in"><div class="logo" style="justify-content:center"><i>Р</i>РОСТ</div><div class="num" id="n">0</div><div class="bar2"><i></i></div></div></div>
+<main>
+<div class="top"><div class="logo"><i>Р</i>РОСТ</div><div style="display:flex"><button class="ib" id="th" aria-label="Сменить тему">◐</button><button class="ib" id="mb" aria-label="Меню" aria-expanded="false">☰</button></div></div>
+<nav id="nav"><a href="#uslugi">Услуги</a><a href="#raschet">Расчёт цены</a><a href="#primery">Примеры</a><a href="#faq">Вопросы</a><a href="#zayavka">Заявка</a></nav>
+<span class="tag">Сайты для малого бизнеса в Казахстане</span>
+<h1>Сайт для вашего бизнеса за 2 дня</h1>
+<p class="lead">Вы открыли кофейню, салон или магазин, а в интернете вас пока не найти. Я сделаю сайт, на котором клиент за минуту поймёт, что вы предлагаете, и сразу напишет вам.</p>
+<div class="row"><a class="btn" href="#zayavka">Заказать сайт</a><a class="btn ghost" href="#primery">Смотреть примеры</a></div>
+
+<div class="stats">
+<div><b>от 1 дня</b><span>до готового сайта</span></div>
+<div><b>5 000 ₸</b><span>стоимость простого сайта</span></div>
+<div><b>Телефон</b><span>удобно открывается на любом экране</span></div>
+<div><b>WhatsApp</b><span>заявки приходят вам в чат</span></div>
+</div>
+
+<h2 id="uslugi">Что я делаю</h2>
+<p class="mute">Выберите, что нужно сейчас. Если сомневаетесь, начните с простого сайта: его можно расширить позже.</p>
+<div class="card"><h3>Сайт-визитка</h3><div class="price">от 5 000 ₸</div><p class="mute">Одна страница: кто вы, чем занимаетесь, адрес, часы работы и кнопки «Позвонить» и «Написать в WhatsApp». Подойдёт, чтобы вас находили и могли связаться.</p><div class="chips"><span>Срок от 1 дня</span><span>Адаптивный дизайн</span></div><button class="btn mini" data-pick="Сайт-визитка">Заказать</button></div>
+<div class="card hot"><h3>Сайт с ценами и меню</h3><div class="price">от 10 000 ₸</div><p class="mute">Каталог услуг или меню с ценами, фото и описаниями. Клиент выбирает заранее и приходит уже с вопросом «хочу вот это».</p><div class="chips"><span>Срок от 2 дней</span><span>Фото и описания</span></div><button class="btn mini" data-pick="Сайт с ценами и меню">Заказать</button></div>
+<div class="card"><h3>Сайт с записью клиентов</h3><div class="price">от 15 000 ₸</div><p class="mute">К сайту добавляется форма записи: клиент выбирает услугу и время, а заявка приходит вам в WhatsApp с готовым текстом.</p><div class="chips"><span>Срок от 3 дней</span><span>Форма заявки</span></div><button class="btn mini" data-pick="Сайт с записью клиентов">Заказать</button></div>
+<p class="mute" style="margin-top:14px;font-size:14px">Это стартовые цены. Точную стоимость назову после короткого разговора о вашем бизнесе.</p>
+
+<h2>Как мы работаем</h2>
+<ul class="steps">
+<li><b>Вы оставляете заявку</b><span class="mute">Пишете, чем занимаетесь и что хотите видеть на сайте. Хватит двух-трёх предложений.</span></li>
+<li><b>Я предлагаю дизайн</b><span class="mute">Присылаю вариант оформления и тексты. Вы видите, как будет выглядеть сайт, до оплаты.</span></li>
+<li><b>Вносим правки</b><span class="mute">Меняем цвета, тексты, цены, пока вам не понравится результат.</span></li>
+<li><b>Запуск</b><span class="mute">После оплаты вы получаете готовую ссылку, которую можно поставить в Instagram и 2ГИС.</span></li>
+</ul>
+
+<h2 id="primery">Примеры</h2>
+<p class="mute">Так могут выглядеть сайты для разных заведений. Это демонстрационные макеты, под вас всё делается индивидуально.</p>
+<div class="demo">
+<div class="phone"><div class="screen"><div class="pole"></div><h4>Борода</h4><p>Мужские стрижки и уход за бородой в центре Алматы.</p><span class="fake">Записаться</span></div><small>Барбершоп: цены, адрес, запись в WhatsApp</small></div>
+<div class="phone"><div class="screen cafe"><div class="cup"></div><h4>Зерно</h4><p>Свежий кофе и десерты каждый день с 8:00.</p><span class="fake">Смотреть меню</span></div><small>Кофейня: меню с ценами и время работы</small></div>
+</div>
+
+<h2 id="raschet">Посчитайте цену</h2>
+<p class="mute">Отметьте, что нужно, и увидите примерную стоимость. Точную цену назову после разговора.</p>
+<div class="box" id="calc">
+<label class="ck"><input type="checkbox" checked disabled><span>Сайт-визитка (основа)</span><b>5 000 ₸</b></label>
+<label class="ck"><input type="checkbox" data-p="5000" data-t="Цены и меню"><span>Цены и меню</span><b>+5 000 ₸</b></label>
+<label class="ck"><input type="checkbox" data-p="5000" data-t="Форма записи клиентов"><span>Форма записи клиентов</span><b>+5 000 ₸</b></label>
+<label class="ck"><input type="checkbox" data-p="2000" data-t="Фото и описания"><span>Фото и описания</span><b>+2 000 ₸</b></label>
+<label class="ck"><input type="checkbox" data-p="3000" data-t="Срочно, за 1 день"><span>Срочно, за 1 день</span><b>+3 000 ₸</b></label>
+<div class="total"><span>Примерно</span><b id="tot">5 000 ₸</b></div>
+<a id="csend" class="btn" href="#" target="_blank" rel="noopener">Отправить расчёт в WhatsApp</a>
+</div>
+
+<h2 id="faq">Частые вопросы</h2>
+<details><summary>Как оплатить?</summary><p>Сначала вы видите дизайн и тексты, и только потом платите. Способ оплаты, например перевод, обсудим в WhatsApp.</p></details>
+<details><summary>Нужен ли свой адрес сайта?</summary><p>Не обязательно. Я дам ссылку, которую можно сразу поставить в Instagram и 2ГИС. Свой адрес вроде название.kz можно подключить позже, он оплачивается отдельно.</p></details>
+<details><summary>Что нужно от меня?</summary><p>Название бизнеса, чем занимаетесь, цены, адрес и часы работы. Фото, если есть. Остальное беру на себя.</p></details>
+<details><summary>А если дизайн не понравится?</summary><p>Исправляем, пока вы не будете довольны. Правки до оплаты бесплатные.</p></details>
+
+<h2 id="zayavka">Оставьте заявку</h2>
+<p class="mute">Заполните три поля, и откроется WhatsApp с готовым сообщением. Останется только нажать «Отправить».</p>
+<div class="box">
+<label>Название бизнеса<input id="name" type="text" placeholder="Например, кофейня «Зерно»" autocomplete="off"></label>
+<label>Чем занимаетесь<select id="sphere"><option>Кофейня или кафе</option><option>Салон красоты или барбершоп</option><option>Магазин</option><option>Услуги (СТО, мойка и т. п.)</option><option>Другое</option></select></label>
+<label>Что нужно<select id="need"><option>Сайт-визитка</option><option>Сайт с ценами и меню</option><option>Сайт с записью клиентов</option><option>Пока не знаю, нужна консультация</option></select></label>
+<a id="send" class="btn" href="#" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+</div>
+<h2>Связаться напрямую</h2>
+<div class="grid2"><a class="btn" href="tel:+77064101838">Позвонить</a><a class="btn ghost" href="https://wa.me/77064101838" target="_blank" rel="noopener">WhatsApp</a><button class="btn ghost" id="cp">Скопировать номер</button><button class="btn ghost" id="sh">Поделиться сайтом</button></div>
+<button class="btn ghost" id="up" style="width:100%;margin-top:10px">Наверх ↑</button>
+<footer>РОСТ. Сайты для малого бизнеса</footer>
+<div id="toast" role="status"></div>
+</main>
+
+<div class="bar"><a class="btn" href="#zayavka">Заказать сайт</a><a class="btn wa" id="wa" href="https://wa.me/77064101838" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.4-2-1-1 .7a4 4 0 0 1-2-2l.7-1-1-2L9 8.5z"/></svg></a></div>
+
+<script>
+(function(){
+var L=document.getElementById('load'),N=document.getElementById('n'),t0=Date.now(),D=1800;
+(function tick(){var p=Math.min(1,(Date.now()-t0)/D);N.textContent=Math.round(p*100);if(p<1){requestAnimationFrame(tick)}else{setTimeout(function(){L.classList.add('hide')},250)}})();
+var n=document.getElementById('name'),s=document.getElementById('sphere'),d=document.getElementById('need'),a=document.getElementById('send');
+function upd(){var t='Здравствуйте! Хочу заказать сайт.\nБизнес: '+(n.value.trim()||'не указано')+'\nСфера: '+s.value+'\nНужно: '+d.value;a.href='https://wa.me/77064101838?text='+encodeURIComponent(t)}
+['input','change'].forEach(function(e){n.addEventListener(e,upd);s.addEventListener(e,upd);d.addEventListener(e,upd)});upd();
+var T=document.getElementById('toast'),tm;function toast(x){T.textContent=x;T.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){T.classList.remove('on')},2400)}
+var nav=document.getElementById('nav'),mb=document.getElementById('mb');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+document.getElementById('th').addEventListener('click',function(){var r=document.documentElement,c=r.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');r.dataset.theme=c==='light'?'dark':'light'});
+Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'),function(b){b.addEventListener('click',function(){d.value=b.getAttribute('data-pick');upd();document.getElementById('zayavka').scrollIntoView({behavior:'smooth'});toast('Выбрано: '+b.getAttribute('data-pick'))})});
+var cks=document.querySelectorAll('#calc input[data-p]'),tot=document.getElementById('tot'),cs=document.getElementById('csend');
+function fmt(x){return String(x).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' ₸'}
+function calc(){var sum=5000,names=['Сайт-визитка'];Array.prototype.forEach.call(cks,function(c){if(c.checked){sum+=+c.getAttribute('data-p');names.push(c.getAttribute('data-t'))}});tot.textContent=fmt(sum);cs.href='https://wa.me/77064101838?text='+encodeURIComponent('Здравствуйте! Хочу заказать сайт.\nНужно: '+names.join(', ')+'\nПримерная цена: '+fmt(sum))}
+Array.prototype.forEach.call(cks,function(c){c.addEventListener('change',calc)});calc();
+function copy(x,m){try{navigator.clipboard.writeText(x).then(function(){toast(m)},function(){toast(x)})}catch(e){toast(x)}}
+document.getElementById('cp').addEventListener('click',function(){copy('+77064101838','Номер скопирован')});
+document.getElementById('sh').addEventListener('click',function(){if(navigator.share){navigator.share({title:document.title,url:location.href}).catch(function(){})}else{copy(location.href,'Ссылка скопирована')}});
+document.getElementById('up').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
